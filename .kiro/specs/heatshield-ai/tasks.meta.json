@@ -1,0 +1,353 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Scaffold the project": [
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895042080
+      },
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895065136
+      },
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895228799
+      }
+    ],
+    "2.1 Create `src/data/demo.js` with two routes, six stations and time-relative seed reports": [
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895044121
+      },
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895242852
+      },
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895361439
+      }
+    ],
+    "2.2 Implement `src/lib/heatEngine.js` (heatIndex, riskLevel, validateConditions, isValidRoute, scoreRoute, rankRoutes, scoreColor)": [
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895044536
+      },
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895256831
+      },
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895362463
+      }
+    ],
+    "3.1 Implement `src/lib/water.js` (isDuplicate, deriveStationStatus, formatRelative, nearestAvailableStation)": [
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895044758
+      },
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895268017
+      },
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895363470
+      }
+    ],
+    "3.2 Implement `src/lib/storage.js` with validation and seed fallback": [
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895044868
+      },
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895274357
+      },
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895364561
+      }
+    ],
+    "3.3 Implement `src/hooks/useWaterReports.js` with submit, reset and a ticking clock": [
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895044966
+      },
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895377711
+      },
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895446676
+      }
+    ],
+    "4. Checkpoint: run `npx vitest --run`; all logic tests pass": [
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895045067
+      },
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895457822
+      },
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895544761
+      }
+    ],
+    "5.1 Create `ui/Card`, `ui/Badge`, `ui/StatusDot`, `ui/Toast` and `ErrorBoundary`": [
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895045171
+      },
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895556799
+      },
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895658636
+      }
+    ],
+    "5.2 Create `Header` with SDG chips, Demo data pill and conditions button; `ConditionsEditor` modal with validation and presets": [
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895045272
+      },
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895676677
+      },
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895901631
+      }
+    ],
+    "5.3 Create `App.jsx` layout with desktop columns, right-side tabs and mobile bottom navigation": [
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895045370
+      },
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797896152370
+      },
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797896350199
+      }
+    ],
+    "6.1 Create `Dashboard` stat cards, risk gauge, travel safety summary and water count": [
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895045472
+      },
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895684900
+      },
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895902640
+      }
+    ],
+    "6.2 Create `MapView` with OSM tiles, colored route polylines, station markers with popups, route selection with fitBounds": [
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895045575
+      },
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895696903
+      },
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895904188
+      }
+    ],
+    "6.3 Add map legend, recenter / water toggle / zoom controls, and `MapFallback` on tile error": [
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895045683
+      },
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797896161971
+      },
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797896349371
+      }
+    ],
+    "7.1 Create `RoutePanel` with comparison cards, factor breakdown bars, explanation, unscorable state and heuristic disclaimer": [
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895045814
+      },
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895704465
+      },
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895905229
+      }
+    ],
+    "7.2 Create `WaterGuardian` with station list, trust badges, report form, duplicate toast and reset": [
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895045998
+      },
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895713394
+      },
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895906352
+      }
+    ],
+    "7.3 Create `AlertPanel` with severity banner, contributing inputs, recommendations, high-risk route and station suggestion, and disclaimer": [
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895046134
+      },
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895923294
+      },
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797896129005
+      }
+    ],
+    "8.1 Run `npm run build` and `npx vitest --run`; fix all errors": [
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895046261
+      },
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797896363734
+      },
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797896581045
+      }
+    ],
+    "8.2 Manual click-through of every button, breakpoints and tile fallback": [
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895046386
+      },
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797896600318
+      },
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797904409952
+      }
+    ],
+    "2. Demo data and heat engine": [
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895362610
+      }
+    ],
+    "3. Water logic and persistence": [
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797895446880
+      }
+    ],
+    "7. Panels": [
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797896129174
+      }
+    ],
+    "6. Dashboard and map": [
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797896349572
+      }
+    ],
+    "5. App shell and shared UI": [
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797896350302
+      }
+    ],
+    "8. Final verification": [
+      {
+        "executionId": "c9ab54ea-c408-4293-8e96-eeb3fa5d8714",
+        "chatSessionId": "sess_157a981f-9e4b-4b54-9e7d-21d4ef275b30",
+        "timestamp": 1797904410103
+      }
+    ]
+  }
+}
